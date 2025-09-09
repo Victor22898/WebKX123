@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Base base</title>
+</head>
+<body>
+
+<p>
+  <a href="{% url 'learning_logs:index' %}">Learning Log</a>
+</p>
+{% block content %}{% endblock content %}
+<a href="learning_logs/urls.py">текст ссылки</a>
+
+<p>
+    <a href="{% url 'learning_logs:index' %}">Learning Log</a> —
+    <a href="{% url 'learning_logs:topics' %}">Topics</a>
+</p>
+{% block content %}{% endblock content %}
+</body>
+</html>
